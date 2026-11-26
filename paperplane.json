@@ -1,0 +1,16 @@
+[
+ {
+  "id": 190368,
+  "name": "金狮",
+  "displayName": "金狮 - Bunny Girl 1 HNLMS Gouden Leeuw Ver2.0 NANODA-SP",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/char0",
+  "image": "Covers/char0.png",
+  "pmx": "Bunny Girl 1 HNLMS Gouden Leeuw Ver2.0 NANODA-SP.pmx",
+  "base": "https://carlutic.github.io/paperplane_39/"
+ }
+]
